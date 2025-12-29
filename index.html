@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zaitoon Real Estate Builders & Developers</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <h2>🏢 Zaitoon Real Estate</h2>
+                    <p>Builders & Developers</p>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#plots">Our Plots</a></li>
+                    <li><a href="#locations">Locations</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="hero-slider">
+            <div class="slide active">
+                <div class="slide-content">
+                    <h1>Trusted Plotting & Land Development Company</h1>
+                    <p>We buy land, convert into plots, and sell legally approved plots for your dream home</p>
+                    <div class="hero-buttons">
+                        <a href="#plots" class="btn btn-primary">View Our Plots</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h1>Legal & Approved Land Plots</h1>
+                    <p>Get your dream plot with complete legal documentation and government approvals</p>
+                    <div class="hero-buttons">
+                        <a href="#plots" class="btn btn-primary">View Our Plots</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h1>Best Locations in Jalna District</h1>
+                    <p>Prime locations near Ghansawangi with excellent connectivity and facilities</p>
+                    <div class="hero-buttons">
+                        <a href="#plots" class="btn btn-primary">View Our Plots</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="slider-nav">
+            <button class="prev" onclick="changeSlide(-1)">❮</button>
+            <button class="next" onclick="changeSlide(1)">❯</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Zaitoon Real Estate Builders & Developers</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>What We Do</h3>
+                    <div class="process-steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>We Buy Land</h4>
+                                <p>We carefully select prime agricultural and non-agricultural land in good locations</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Convert Into Plots</h4>
+                                <p>We develop the land by creating proper roads, drainage, and plot divisions</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Sell Legal Plots</h4>
+                                <p>We sell fully approved plots with complete legal documentation and clear titles</p>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="about-description">
+                        We are a trusted name in land development and plotting business in Jalna district. 
+                        Our focus is to provide affordable and legal plots to families who want to build their dream homes. 
+                        We ensure all our plots have proper approvals and clear documentation.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plots Section -->
+    <section id="plots" class="plots">
+        <div class="container">
+            <h2>Our Available Plots</h2>
+            <div class="plots-grid">
+                <div class="plot-card">
+                    <div class="plot-image">
+                        <div class="placeholder-img">🏞️</div>
+                    </div>
+                    <div class="plot-info">
+                        <h3>Green Valley Plots</h3>
+                        <p class="location">📍 Kumbhar Pimpalgaon</p>
+                        <p class="size">📐 30x40 sq ft plots</p>
+                        <p class="description">Well-developed plots with road connectivity and basic amenities</p>
+                        <button class="btn btn-primary" onclick="viewLocation('Kumbhar Pimpalgaon')">View Location</button>
+                    </div>
+                </div>
+                <div class="plot-card">
+                    <div class="plot-image">
+                        <div class="placeholder-img">🌳</div>
+                    </div>
+                    <div class="plot-info">
+                        <h3>Sunrise Heights</h3>
+                        <p class="location">📍 Near Ghansawangi</p>
+                        <p class="size">📐 40x60 sq ft plots</p>
+                        <p class="description">Premium plots with excellent connectivity to main road</p>
+                        <button class="btn btn-primary" onclick="viewLocation('Ghansawangi')">View Location</button>
+                    </div>
+                </div>
+                <div class="plot-card">
+                    <div class="plot-image">
+                        <div class="placeholder-img">🏡</div>
+                    </div>
+                    <div class="plot-info">
+                        <h3>Dream Land Plots</h3>
+                        <p class="location">📍 Jalna Road</p>
+                        <p class="size">📐 25x50 sq ft plots</p>
+                        <p class="description">Affordable plots perfect for small families</p>
+                        <button class="btn btn-primary" onclick="viewLocation('Jalna')">View Location</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Locations Section -->
+    <section id="locations" class="locations">
+        <div class="container">
+            <h2>Our Locations</h2>
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d119066.41234567!2d75.8!3d19.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdb9876543210ab%3A0x1234567890abcdef!2sJalna%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin"
+                    width="100%" 
+                    height="400" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+            <div class="location-info">
+                <h3>We Serve These Areas:</h3>
+                <ul>
+                    <li>Kumbhar Pimpalgaon</li>
+                    <li>Ghansawangi</li>
+                    <li>Jalna City</li>
+                    <li>Surrounding Villages</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Our Work Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openModal('🏞️', 'Plot Development Work')">
+                    <div class="gallery-img">🏞️</div>
+                    <p>Plot Development</p>
+                </div>
+                <div class="gallery-item" onclick="openModal('🛣️', 'Road Construction')">
+                    <div class="gallery-img">🛣️</div>
+                    <p>Road Construction</p>
+                </div>
+                <div class="gallery-item" onclick="openModal('🏗️', 'Site Development')">
+                    <div class="gallery-img">🏗️</div>
+                    <p>Site Development</p>
+                </div>
+                <div class="gallery-item" onclick="openModal('📋', 'Site Banner')">
+                    <div class="gallery-img">📋</div>
+                    <p>Site Banners</p>
+                </div>
+                <div class="gallery-item" onclick="openModal('🌳', 'Green Spaces')">
+                    <div class="gallery-img">🌳</div>
+                    <p>Green Spaces</p>
+                </div>
+                <div class="gallery-item" onclick="openModal('🏡', 'Ready Plots')">
+                    <div class="gallery-img">🏡</div>
+                    <p>Ready Plots</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <div class="contact-item">
+                        <h4>📞 Phone Numbers</h4>
+                        <p><a href="tel:8888990313">8888990313</a></p>
+                        <p><a href="tel:8983104011">8983104011</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>📧 Email</h4>
+                        <p><a href="mailto:shaikhjuman00@gmail.com">shaikhjuman00@gmail.com</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>📍 Office Address</h4>
+                        <p>Near Priyadarshini Bank,<br>
+                        Kumbhar Pimpalgaon,<br>
+                        Tq. Ghansawangi,<br>
+                        Dist. Jalna – 431211</p>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="mobile" placeholder="Mobile Number" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Zaitoon Real Estate Builders & Developers. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTop" class="scroll-top">↑</button>
+
+    <!-- Modal for Gallery -->
+    <div id="imageModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="modalImage" class="modal-image"></div>
+            <p id="modalCaption"></p>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
